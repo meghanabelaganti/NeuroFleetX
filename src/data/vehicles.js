@@ -1,0 +1,1 @@
+export const vehicles=[{id:'V01',status:'Available',battery:80},{id:'V02',status:'In Use',battery:45},{id:'V03',status:'Service',battery:20}];

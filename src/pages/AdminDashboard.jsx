@@ -1,0 +1,1 @@
+export default function AdminDashboard(){return(<div><h1>Admin Dashboard</h1><p>Total Fleet:12</p><p>Trips Today:8</p><p>Active Routes:5</p></div>);}
